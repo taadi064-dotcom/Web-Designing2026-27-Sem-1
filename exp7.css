@@ -1,0 +1,48 @@
+body {
+    font-family: "Times New Roman", serif;
+}
+
+.container {
+    width: 90%;
+    height: 150px;
+    border: 1px solid gray;
+    margin: 30px auto;
+}
+
+header {
+    background-color: #ddd;
+    text-align: center;
+    padding: 12px;
+    display: block;
+}
+
+header span {
+    color: brown;
+}
+
+.menu {
+    padding: 12px 5px;
+}
+
+.menu a {
+    display: inline-block;
+    background-color: lightblue;
+    color: black;
+    padding: 5px;
+    margin-right: 5px;
+    text-decoration: none;
+}
+
+.user-menu {
+    padding: 0px 5px;
+    clear: both;
+}
+
+.user-menu a {
+    display: inline-block;
+    background-color: lightgreen;
+    color: black;
+    padding: 5px;
+    margin-right: 5px;
+    text-decoration: none;
+}
